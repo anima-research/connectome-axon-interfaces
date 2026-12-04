@@ -1,5 +1,15 @@
 # @connectome/axon-interfaces
 
+> **Deprecated / Legacy Package**
+>
+> `@connectome/axon-interfaces` belongs to the superseded VEIL/FLEX/AXON generation of Connectome. For new development, migrate to the active Connectome and MCPL v0.5 stack:
+>
+> - **MCPL v0.5 TypeScript SDK:** [`@animalabs/mcpl-core`](https://github.com/anima-research/mcpl-core-ts) ([protocol spec](https://github.com/anima-research/mcpl))
+> - **Agent Runtime & Modules:** [anima-research/agent-framework](https://github.com/anima-research/agent-framework)
+> - **Host Runtime:** [anima-research/connectome-host](https://github.com/anima-research/connectome-host)
+>
+> This package remains available for reference and legacy AXON integrations.
+
 Shared TypeScript interfaces for Connectome AXON components.
 
 ## Overview

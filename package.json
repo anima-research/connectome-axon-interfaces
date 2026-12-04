@@ -10,6 +10,7 @@
   "scripts": {
     "build": "tsc",
     "watch": "tsc --watch",
+    "test": "bun test",
     "clean": "rm -rf dist",
     "prepublishOnly": "npm run clean && npm run build"
   },
